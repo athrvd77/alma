@@ -728,7 +728,7 @@ struct HerdrSnapshot: Equatable, Sendable {
     /// first pane.
     func leadPane(in tab: HerdrTab) -> HerdrPane? {
         let list = panes(in: tab)
-        guard !list.isEmpty else { return nil }
+        guard list.count > 1 else { return list.first }
         let inTab = Set(list.map(\.id))
         var isParent = Set<String>()
         for p in list {
