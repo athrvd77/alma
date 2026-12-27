@@ -9,13 +9,13 @@
     "BashOutput": {
       "name": "BashOutput",
       "digest": "fb1d7807f22902d5",
-      "units": 1742,
+      "units": 1799,
       "cjk": 0
     },
     "KillShell": {
       "name": "KillShell",
       "digest": "eb16db5476d7c667",
-      "units": 547,
+      "units": 566,
       "cjk": 0
     },
     "Read": {
@@ -57,7 +57,7 @@
     "TaskOutput": {
       "name": "TaskOutput",
       "digest": "71b330216fbc95a5",
-      "units": 1400,
+      "units": 1476,
       "cjk": 0
     },
     "Skill": {
@@ -81,7 +81,7 @@
     "WebFetch": {
       "name": "WebFetch",
       "digest": "cc7bb5651c130b72",
-      "units": 957,
+      "units": 976,
       "cjk": 0
     },
     "BrowserOpen": {
@@ -267,7 +267,7 @@
     "AskUserQuestion": {
       "name": "AskUserQuestion",
       "digest": "cdeee0c951ec6cf2",
-      "units": 2377,
+      "units": 2365,
       "cjk": 0
     },
     "PresentationCreate": {
@@ -303,7 +303,7 @@
     "PresentationInspectTemplate": {
       "name": "PresentationInspectTemplate",
       "digest": "64045e8815ef2ad3",
-      "units": 1087,
+      "units": 1075,
       "cjk": 0
     },
     "PresentationExtractMaterial": {
@@ -327,7 +327,7 @@
     "PresentationListLayouts": {
       "name": "PresentationListLayouts",
       "digest": "4b34051743c91471",
-      "units": 2113,
+      "units": 2063,
       "cjk": 0
     },
     "EditHashline": {
