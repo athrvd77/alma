@@ -9,13 +9,13 @@
     "BashOutput": {
       "name": "BashOutput",
       "digest": "fb1d7807f22902d5",
-      "units": 1799,
+      "units": 1742,
       "cjk": 0
     },
     "KillShell": {
       "name": "KillShell",
       "digest": "eb16db5476d7c667",
-      "units": 566,
+      "units": 547,
       "cjk": 0
     },
     "Read": {
@@ -50,14 +50,14 @@
     },
     "Task": {
       "name": "Task",
-      "digest": "15c52e6e2a151071",
-      "units": 17714,
+      "digest": "df87f79dbf2ae5ce",
+      "units": 17633,
       "cjk": 6
     },
     "TaskOutput": {
       "name": "TaskOutput",
       "digest": "71b330216fbc95a5",
-      "units": 1476,
+      "units": 1400,
       "cjk": 0
     },
     "Skill": {
@@ -81,7 +81,7 @@
     "WebFetch": {
       "name": "WebFetch",
       "digest": "cc7bb5651c130b72",
-      "units": 976,
+      "units": 957,
       "cjk": 0
     },
     "BrowserOpen": {
@@ -327,7 +327,7 @@
     "PresentationListLayouts": {
       "name": "PresentationListLayouts",
       "digest": "4b34051743c91471",
-      "units": 2063,
+      "units": 2113,
       "cjk": 0
     },
     "EditHashline": {
