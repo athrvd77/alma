@@ -989,6 +989,11 @@ func New(cfg Config) *Server {
 					s.bgResume.markConsumed(id)
 				}
 				return ids
+			},
+			UserStopped: func(tid string) {
+				if s.legion != nil {
+					go s.legion.LeadStopped(lead.AlmaRef(tid))
+				}
 			}})
 	}
 	// B23: /api/chat/completions (text-only requests on custom / openai /
